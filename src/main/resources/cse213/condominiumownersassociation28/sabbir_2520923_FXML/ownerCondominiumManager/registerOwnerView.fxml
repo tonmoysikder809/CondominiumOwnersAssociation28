@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="582.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.ownerCondominiumManager.registerOwnerController">
+   <children>
+      <Text layoutX="21.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" Name" />
+      <TextField fx:id="nameTF" layoutX="98.0" layoutY="21.0" />
+      <Text layoutX="352.0" layoutY="38.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NID Number" />
+      <TextField fx:id="nidNumberTF" layoutX="431.0" layoutY="21.0" />
+      <Text layoutX="15.0" layoutY="78.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone Number" />
+      <TextField fx:id="phoneNumberTF" layoutX="105.0" layoutY="61.0" />
+      <TextField fx:id="emailAddressTF" layoutX="431.0" layoutY="61.0" />
+      <Text layoutX="348.0" layoutY="77.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email Address" />
+      <ComboBox fx:id="vacantUnitTF" layoutX="121.0" layoutY="101.0" prefWidth="150.0" />
+      <Button layoutX="448.0" layoutY="113.0" mnemonicParsing="false" onAction="#saveButtonOnAction" text="Save" />
+      <Button layoutX="522.0" layoutY="113.0" mnemonicParsing="false" onAction="#clearButtonOnAction" text="Clear" />
+      <Text layoutX="15.0" layoutY="118.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select Vacant Unit" />
+      <TableView layoutX="11.0" layoutY="165.0" prefHeight="200.0" prefWidth="580.0">
+        <columns>
+          <TableColumn fx:id="nameTC" prefWidth="75.0" text="Name" />
+          <TableColumn fx:id="nidTC" prefWidth="107.5" text="NID" />
+            <TableColumn fx:id="PhoneNoTC" prefWidth="124.0" text="Phone No" />
+            <TableColumn prefWidth="107.5" text="Email" />
+            <TableColumn fx:id="vacantUnitTC" prefWidth="164.0" text=" Vacant Unit" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
