@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="818.0" prefWidth="1018.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Tonmoy_2311978.FacilityManager.Controller.FacilityManagerDashboardViewController">
+   <children>
+      <Label layoutX="54.0" layoutY="26.0" prefHeight="46.0" prefWidth="411.0" text="Condominium Management System">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="54.0" layoutY="72.0" prefHeight="40.0" prefWidth="315.0" text="Facility Manager Dashboard">
+         <font>
+            <Font name="Archivo Narrow Medium" size="21.0" />
+         </font>
+      </Label>
+      <Button layoutX="-530.0" layoutY="-203.0" mnemonicParsing="false" text="Button" />
+      <Button layoutX="54.0" layoutY="150.0" mnemonicParsing="false" onAction="#amenityRegistrationButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Amenity Registration">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="369.0" layoutY="150.0" mnemonicParsing="false" onAction="#bookingReqButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Booking Requests">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="684.0" layoutY="150.0" mnemonicParsing="false" onAction="#closeAmenityButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Close Amenity">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="54.0" layoutY="362.0" mnemonicParsing="false" onAction="#amenityInspectionButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Amenity Inspection">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="369.0" layoutY="362.0" mnemonicParsing="false" onAction="#parkingSpaceRegistrationButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Parking Space Registration">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="684.0" layoutY="362.0" mnemonicParsing="false" onAction="#assignParkingButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Assign Parking">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="54.0" layoutY="574.0" mnemonicParsing="false" onAction="#moveReqButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Move Requests">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="369.0" layoutY="574.0" mnemonicParsing="false" onAction="#communityEventsButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Community Events">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Button>
+      <Button layoutX="684.0" layoutY="589.0" mnemonicParsing="false" onAction="#changePassButtonOnAction" prefHeight="58.0" prefWidth="284.0" text="Change Password">
+         <font>
+            <Font name="Roboto Medium" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="684.0" layoutY="678.0" mnemonicParsing="false" onAction="#logOutButtonOnAction" prefHeight="58.0" prefWidth="284.0" text="Log Out">
+         <font>
+            <Font name="Roboto Medium" size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

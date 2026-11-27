@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="486.0" prefWidth="837.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Tonmoy_2311978.Receptionist.Controller.ReceptionistDashboardViewController">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" text="Condominium Management System">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="48.0" text="Receptionist Dashboard">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <Line endX="710.0" layoutX="115.0" layoutY="81.0" startX="-100.0" />
+      <Button layoutX="15.0" layoutY="92.0" mnemonicParsing="false" onAction="#parcelManagementButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Parcel Management">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="291.0" layoutY="92.0" mnemonicParsing="false" onAction="#visitorCheckInButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Visitor Check-In">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="564.0" layoutY="92.0" mnemonicParsing="false" onAction="#vendorWorkerCheckInButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Vendor Worker Check In">
+         <font>
+            <Font name="Roboto Medium" size="20.0" />
+         </font>
+      </Button>
+      <Button layoutX="15.0" layoutY="216.0" mnemonicParsing="false" onAction="#checkOutButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Check Out">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="291.0" layoutY="216.0" mnemonicParsing="false" onAction="#commonAreaProblemButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Common Area Problem">
+         <font>
+            <Font name="Roboto Medium" size="20.0" />
+         </font>
+      </Button>
+      <Button layoutX="564.0" layoutY="216.0" mnemonicParsing="false" onAction="#securityIncidentButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Security Incident">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="15.0" layoutY="341.0" mnemonicParsing="false" onAction="#resolveIncidentButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Resolve Incident">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="291.0" layoutY="341.0" mnemonicParsing="false" onAction="#dailyEntryLogButtonOnAction" prefHeight="108.0" prefWidth="250.0" text="Daily Entry Log">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="564.0" layoutY="341.0" mnemonicParsing="false" onAction="#changePassButtonOnAction" prefHeight="33.0" prefWidth="250.0" text="Change Password">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="564.0" layoutY="404.0" mnemonicParsing="false" onAction="#logOutButtonOnAction" prefHeight="33.0" prefWidth="250.0" text="Log Out">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

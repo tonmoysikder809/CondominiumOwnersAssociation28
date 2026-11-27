@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="552.0" prefWidth="724.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Tonmoy_2311978.FacilityManager.Controller.U3G5_ParkingSpaceRegistrationViewController">
+   <children>
+      <Label layoutX="24.0" layoutY="26.0" text="Parking Space Registration">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Label>
+      <Line endX="576.0" layoutX="125.0" layoutY="67.0" startX="-100.0" />
+      <Label layoutX="25.0" layoutY="75.0" text="Space Number">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="spaceNumberTextField" layoutX="25.0" layoutY="108.0" prefHeight="33.0" prefWidth="677.0" />
+      <Label layoutX="25.0" layoutY="151.0" text="Location">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="locationComboBox" layoutX="28.0" layoutY="184.0" prefHeight="33.0" prefWidth="677.0" />
+      <Button layoutX="28.0" layoutY="231.0" mnemonicParsing="false" onAction="#registerParkingSpaceButtonOnAction" prefHeight="33.0" prefWidth="677.0" text="Register">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="25.0" layoutY="281.0" text="Registered Parking Spaces">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <TableView fx:id="registeredParkingSpacesTableView" layoutX="28.0" layoutY="321.0" prefHeight="200.0" prefWidth="677.0">
+        <columns>
+          <TableColumn fx:id="spaceNumberTableCol" prefWidth="225.0" text="Space Number" />
+          <TableColumn fx:id="locationTableCol" prefWidth="220.0" text="Location" />
+            <TableColumn fx:id="availabilityTableCol" prefWidth="231.0" text="Availability Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="597.0" layoutY="29.0" mnemonicParsing="false" onAction="#homeButtonOnAction" prefHeight="16.0" prefWidth="105.0" text="Home">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
