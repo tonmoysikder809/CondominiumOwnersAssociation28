@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="905.0" prefWidth="851.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.LateFeeViewController">
+   <children>
+      <VBox layoutX="14.0" layoutY="6.0" prefHeight="46.0" prefWidth="133.0">
+         <children>
+            <Label text="Late Fee Management" />
+         </children>
+      </VBox>
+      <HBox layoutX="14.0" layoutY="29.0" prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Label text="Late Fee Rate" />
+                  <Label text="read-only" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <VBox layoutX="14.0" layoutY="95.0" prefHeight="200.0" prefWidth="654.0">
+         <children>
+            <Label text="Overdue Bills" />
+            <TableView prefHeight="200.0" prefWidth="200.0">
+              <columns>
+                <TableColumn prefWidth="75.0" text="colBillId" />
+                <TableColumn prefWidth="75.0" text="colUnitNo" />
+                  <TableColumn prefWidth="75.0" text="colOwnerName" />
+                  <TableColumn prefWidth="75.0" text="colBillingPeriod" />
+                  <TableColumn prefWidth="75.0" text="colDueDate" />
+                  <TableColumn prefWidth="75.0" text="colDaysOverdue" />
+                  <TableColumn prefWidth="75.0" text="colBaseMaintenance" />
+                  <TableColumn prefWidth="75.0" text="colTotalAmount" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+      <VBox layoutX="41.0" layoutY="309.0" prefHeight="324.0" prefWidth="665.0">
+         <children>
+            <Label text="Late Fee Preview" />
+            <GridPane>
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Label text="Base Maintenance Charge" />
+                  <Label text="Late Fee" GridPane.rowIndex="1" />
+                  <Label text="Updated Total Amount" GridPane.rowIndex="2" />
+                  <Label text="lblBaseCharge" GridPane.columnIndex="1" />
+                  <Label text="lblLateFeeAmount" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  <Label text="lblUpdatedTotal" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+               </children>
+            </GridPane>
+            <HBox prefHeight="98.0" prefWidth="665.0">
+               <children>
+                  <Button mnemonicParsing="false" text="Apply Late Fee" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <Group />
+      <Label layoutX="59.0" layoutY="640.0" text="error/success message" />
+   </children>
+</AnchorPane>

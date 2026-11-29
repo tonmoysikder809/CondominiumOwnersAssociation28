@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="868.0" prefWidth="821.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.ExpenseViewController">
+   <children>
+      <VBox layoutX="14.0" layoutY="14.0" prefHeight="52.0" prefWidth="131.0">
+         <children>
+            <Label text="Expense Management" />
+         </children>
+      </VBox>
+      <VBox layoutX="6.0" layoutY="66.0" prefHeight="417.0" prefWidth="776.0">
+         <children>
+            <Label text="Record Expense" />
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox prefHeight="100.0" prefWidth="258.0">
+                     <children>
+                        <Label text="Payment Type&quot;" />
+                        <ComboBox prefWidth="150.0" promptText="cbPaymentType" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="277.0">
+                     <children>
+                        <Label text="Verified Invoice" />
+                        <ComboBox prefWidth="150.0" promptText="cbVerifiedInvoice" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="235.0">
+                     <children>
+                        <Label text="Vendor" />
+                        <Label text="lblVendor" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox prefHeight="100.0" prefWidth="213.0">
+                     <children>
+                        <Label text="Category" />
+                        <Label />
+                        <ComboBox prefWidth="150.0" promptText="cbCategory" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="262.0">
+                     <children>
+                        <Label text="Amount" />
+                        <TextField floatText="txtAmount" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="298.0">
+                     <children>
+                        <Label text="Payment Method" />
+                        <ComboBox prefWidth="150.0" promptText="cbPaymentMethod" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox prefHeight="100.0" prefWidth="230.0">
+                     <children>
+                        <Label text="Payment Date" />
+                        <DatePicker />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="221.0">
+                     <children>
+                        <Label text="Payment Reference" />
+                        <TextField floatText="txtPaymentReference" />
+                     </children>
+                  </VBox>
+                  <VBox prefHeight="100.0" prefWidth="323.0">
+                     <children>
+                        <Label text="Remarks" />
+                        <TextField fx:id="txtRemarks" floatText="txtRemarks" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" prefHeight="26.0" prefWidth="198.0" text="btnSaveExpense" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <VBox layoutX="6.0" layoutY="434.0" prefHeight="269.0" prefWidth="719.0">
+         <children>
+            <Label text="Recorded Expenses" />
+            <TableView prefHeight="200.0" prefWidth="200.0">
+              <columns>
+                <TableColumn prefWidth="75.0" text="colExpenseId" />
+                <TableColumn prefWidth="75.0" text="colPaymentType" />
+                  <TableColumn fx:id="colategory" prefWidth="75.0" text="colCategory" />
+                  <TableColumn prefWidth="75.0" text="colVendor" />
+                  <TableColumn prefWidth="75.0" text="colAmount" />
+                  <TableColumn prefWidth="75.0" text="colPaymentMethod" />
+                  <TableColumn prefWidth="75.0" text="colPaymentDate" />
+                  <TableColumn prefWidth="75.0" text="colPaymentReference" />
+                  <TableColumn prefWidth="75.0" text="colRemarks" />
+              </columns>
+            </TableView>
+         </children>
+      </VBox>
+      <Label layoutX="40.0" layoutY="724.0" text="error/success message" />
+   </children>
+</AnchorPane>

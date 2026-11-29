@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="797.0" prefWidth="848.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.FinancialReportViewController">
+   <children>
+      <VBox layoutX="9.0" prefHeight="56.0" prefWidth="105.0">
+         <children>
+            <Label text="Financial Reports" />
+         </children>
+      </VBox>
+      <VBox layoutX="9.0" layoutY="28.0" prefHeight="245.0" prefWidth="766.0">
+         <children>
+            <Label text="Monthly Financial Report" />
+            <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="89.0" prefWidth="201.0">
+               <children>
+                  <Label text="Month&quot;" />
+                  <ComboBox prefWidth="150.0" promptText="cbReportMonth" />
+               </children>
+            </HBox>
+            <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Label text="Year" />
+                  <ComboBox prefWidth="150.0" promptText="cbReportYear" />
+               </children></HBox>
+            <Button mnemonicParsing="false" text="btnGeneratePreview " />
+         </children>
+      </VBox>
+      <VBox layoutX="14.0" layoutY="281.0" prefHeight="200.0" prefWidth="516.0">
+         <children>
+            <Label text="Report Preview" />
+            <TextArea prefHeight="45.0" prefWidth="418.0" text="taReportPreview " />
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" text="btnSaveAsText " />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <Label layoutX="40.0" layoutY="481.0" text="error/success message" />
+   </children>
+</AnchorPane>
