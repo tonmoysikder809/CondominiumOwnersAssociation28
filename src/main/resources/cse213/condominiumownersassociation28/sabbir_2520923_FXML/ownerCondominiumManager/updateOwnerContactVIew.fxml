@@ -2,34 +2,41 @@
 
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.ownerCondominiumManager.updateOwnerContactController">
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.ownerCondominiumManager.UpdateOwnerContactController">
    <children>
-      <ComboBox fx:id="ownerTF" layoutX="119.0" layoutY="24.0" prefWidth="150.0" />
-      <Text layoutX="48.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Owner" />
-      <Text layoutX="321.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Current Phone No" />
-      <Text layoutX="48.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Current Email" />
-      <Text layoutX="332.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="New Phone No" />
-      <Text layoutX="48.0" layoutY="153.0" strokeType="OUTSIDE" strokeWidth="0.0" text="New Email " />
-      <TextField fx:id="currentEmailTF" layoutX="129.0" layoutY="79.0" />
-      <TextField fx:id="CurrentPhoneNoTF" layoutX="429.0" layoutY="24.0" />
-      <TextField fx:id="newPhoneNOTF" layoutX="429.0" layoutY="79.0" />
-      <TextField fx:id="newEmailTF" layoutX="107.0" layoutY="136.0" />
-      <Button layoutX="332.0" layoutY="136.0" mnemonicParsing="false" onAction="#updateDataButtonOnAction" text="Update Data" />
-      <TableView layoutX="92.0" layoutY="185.0" prefHeight="200.0" prefWidth="466.0">
-         <columns>
-            <TableColumn fx:id="ownerTC" prefWidth="75.0" text="Owner" />
-            <TableColumn fx:id="currentPhonrNoTC" prefWidth="75.0" text="Current Phone No" />
-            <TableColumn fx:id="currentEmailTC" prefWidth="75.0" text="Current Email" />
-            <TableColumn fx:id="newPhoneNoTC" prefWidth="75.0" text="New Phone No" />
-            <TableColumn fx:id="newEmailTC" prefWidth="75.0" text="New Email" />
-         </columns>
+      <Label layoutX="285.0" layoutY="21.0" style="-fx-font-weight: bold;" text="Update Owner Contact Information">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="20" layoutY="74" text="Owner:" />
+      <ComboBox fx:id="ownerCB" layoutX="175" layoutY="70" onAction="#ownerCBOnAction" prefWidth="220" promptText="Select" />
+      <Label layoutX="20" layoutY="114" text="Current Phone:" />
+      <Label fx:id="currentPhoneLabel" layoutX="175" layoutY="114" prefWidth="220" text="-" />
+      <Label layoutX="20" layoutY="146" text="Current Email:" />
+      <Label fx:id="currentEmailLabel" layoutX="175" layoutY="146" prefWidth="220" text="-" />
+      <Label layoutX="20" layoutY="178" text="New Phone:" />
+      <TextField fx:id="newPhoneTF" layoutX="175" layoutY="174" prefWidth="220" />
+      <Label layoutX="20" layoutY="218" text="New Email:" />
+      <TextField fx:id="newEmailTF" layoutX="175" layoutY="214" prefWidth="220" />
+      <Button layoutX="652.0" layoutY="174.0" mnemonicParsing="false" onAction="#updateButtonOnAction" prefWidth="80" text="Update" />
+      <Button layoutX="603.0" layoutY="235.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="ownerTable" layoutX="187.0" layoutY="303.0" prefHeight="243.0" prefWidth="560">
+        <columns>
+          <TableColumn fx:id="ownerIdTC" prefWidth="111" text="Owner ID" />
+          <TableColumn fx:id="nameTC" prefWidth="111" text="Name" />
+          <TableColumn fx:id="unitNumberTC" prefWidth="111" text="Unit No." />
+          <TableColumn fx:id="phoneTC" prefWidth="111" text="Phone" />
+          <TableColumn fx:id="emailTC" prefWidth="111" text="Email" />
+        </columns>
       </TableView>
    </children>
 </AnchorPane>

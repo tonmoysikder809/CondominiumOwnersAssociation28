@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.loginController">
+   <children>
+      <TextField fx:id="idTF" layoutX="66.0" layoutY="23.0" />
+      <Text layoutX="22.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ID" />
+      <Text layoutX="255.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name" />
+      <TextField fx:id="nameTF" layoutX="300.0" layoutY="23.0" />
+      <Text layoutX="23.0" layoutY="79.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+      <Text layoutX="260.0" layoutY="79.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Role" />
+      <TextField fx:id="roleTF" layoutX="300.0" layoutY="62.0" />
+      <Text layoutX="37.0" layoutY="141.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+      <TextField fx:id="statusTF" layoutX="86.0" layoutY="124.0" />
+      <Button layoutX="234.0" layoutY="252.0" mnemonicParsing="false" onAction="#loginButtonOnAction" text="Login" />
+      <Label fx:id="errorMessageLabel" alignment="CENTER" layoutX="-1.0" layoutY="192.0" prefHeight="17.0" prefWidth="600.0" text="Error Message" textFill="#a41515" />
+      <PasswordField fx:id="passwordPF" layoutX="86.0" layoutY="62.0" />
+   </children>
+</AnchorPane>
