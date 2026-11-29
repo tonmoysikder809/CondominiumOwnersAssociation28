@@ -13,7 +13,6 @@ import javafx.scene.control.cell.PropertyValueFactory;
 
 import java.util.ArrayList;
 
-// User-1, Goal-7: Add Vendor
 public class AddVendorController {
 
     @FXML
