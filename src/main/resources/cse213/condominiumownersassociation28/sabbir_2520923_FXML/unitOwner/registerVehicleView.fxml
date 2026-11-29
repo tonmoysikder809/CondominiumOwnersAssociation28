@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.unitOwner.RegisterVehicleController">
+   <children>
+      <Label layoutX="355.0" layoutY="14.0" style="-fx-font-weight: bold;" text="Register Vehicle">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="20" layoutY="74" text="Registration Number:" />
+      <TextField fx:id="registrationNumberTF" layoutX="175" layoutY="70" prefWidth="220" />
+      <Label layoutX="20" layoutY="114" text="Make:" />
+      <TextField fx:id="makeTF" layoutX="175" layoutY="110" prefWidth="220" />
+      <Label layoutX="20" layoutY="154" text="Model:" />
+      <TextField fx:id="modelTF" layoutX="175" layoutY="150" prefWidth="220" />
+      <Label layoutX="20" layoutY="194" text="Vehicle Type:" />
+      <ComboBox fx:id="vehicleTypeCB" layoutX="175" layoutY="190" prefWidth="220" promptText="Select" />
+      <Button layoutX="710.0" layoutY="123.0" mnemonicParsing="false" onAction="#submitButtonOnAction" prefWidth="80" text="Submit" />
+      <Button layoutX="500.0" layoutY="123.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefWidth="80" text="Clear" />
+      <Button layoutX="551.0" layoutY="190.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="vehicleTable" layoutX="163.0" layoutY="253.0" prefHeight="287.0" prefWidth="371.0">
+        <columns>
+          <TableColumn fx:id="registrationNumberTC" prefWidth="92" text="Reg. Number" />
+          <TableColumn fx:id="makeTC" prefWidth="92" text="Make" />
+          <TableColumn fx:id="modelTC" prefWidth="92" text="Model" />
+          <TableColumn fx:id="vehicleTypeTC" prefWidth="92" text="Type" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

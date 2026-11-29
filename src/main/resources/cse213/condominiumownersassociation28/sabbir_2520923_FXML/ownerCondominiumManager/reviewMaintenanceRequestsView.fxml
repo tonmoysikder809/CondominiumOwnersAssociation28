@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.sabbir_2520923_java.ownerCondominiumManager.ReviewMaintenanceRequestsController">
+   <children>
+      <Label layoutX="292.0" layoutY="14.0" style="-fx-font-weight: bold;" text="Review Maintenance Requests">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="20" layoutY="70" />
+      <Label layoutX="20" layoutY="104" text="Request ID:" />
+      <Label fx:id="requestIdLabel" layoutX="175" layoutY="104" prefWidth="220" text="-" />
+      <Label layoutX="20" layoutY="136" text="Unit / Area:" />
+      <Label fx:id="unitAreaLabel" layoutX="175" layoutY="136" prefWidth="220" text="-" />
+      <Label layoutX="20" layoutY="168" text="Request Date:" />
+      <Label fx:id="requestDateLabel" layoutX="175" layoutY="168" prefWidth="220" text="-" />
+      <Label layoutX="428.0" layoutY="104.0" text="Description:" />
+      <TextArea fx:id="descriptionTA" layoutX="585.0" layoutY="73.0" prefHeight="80" prefWidth="220" wrapText="true" />
+      <Label layoutX="50.0" layoutY="212.0" text="Decision:" />
+      <ComboBox fx:id="decisionCB" layoutX="162.0" layoutY="208.0" prefWidth="220" promptText="Select" />
+      <Label layoutX="411.0" layoutY="220.0" text="Reason / Remarks:" />
+      <TextArea fx:id="reasonTA" layoutX="577.0" layoutY="185.0" prefHeight="70" prefWidth="220" wrapText="true" />
+      <Button layoutX="88.0" layoutY="302.0" mnemonicParsing="false" onAction="#submitDecisionButtonOnAction" prefWidth="159" text="Submit Decision" />
+      <Button layoutX="460.0" layoutY="302.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="requestTable" layoutX="94.0" layoutY="410.0" onMouseClicked="#requestTableOnMouseClicked" prefHeight="114.0" prefWidth="560">
+        <columns>
+          <TableColumn fx:id="requestIdTC" prefWidth="92" text="Request ID" />
+          <TableColumn fx:id="unitNumberTC" prefWidth="92" text="Request Date" />
+          <TableColumn fx:id="areaTypeTC" prefWidth="92" text="Area" />
+          <TableColumn fx:id="categoryTC" prefWidth="92" text="Decision" />
+          <TableColumn fx:id="urgencyTC" prefWidth="92" text="Description" />
+          <TableColumn fx:id="sourceTC" prefWidth="92" text="Reason" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
