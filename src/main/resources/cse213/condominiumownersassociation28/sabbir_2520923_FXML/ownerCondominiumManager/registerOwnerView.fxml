@@ -30,15 +30,15 @@
       <Button layoutX="652.0" layoutY="163.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefWidth="80" text="Clear" />
       <Button layoutX="603.0" layoutY="268.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
       <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
-      <TableView fx:id="ownerTable" layoutX="87.0" layoutY="326.0" prefHeight="218.0" prefWidth="556.0">
+      <TableView fx:id="ownerTable" layoutX="87.0" layoutY="326.0" prefHeight="218.0" prefWidth="397.0">
         <columns>
-          <TableColumn fx:id="ownerIdTC" prefWidth="79" text="Owner ID" />
+          <TableColumn fx:id="ownerIdTC" prefWidth="79" text="Unit No." />
           <TableColumn fx:id="nameTC" prefWidth="79" text="Name" />
           <TableColumn fx:id="nidTC" prefWidth="79" text="NID" />
           <TableColumn fx:id="phoneTC" prefWidth="79" text="Phone" />
           <TableColumn fx:id="emailTC" prefWidth="79" text="Email" />
-          <TableColumn fx:id="unitNumberTC" prefWidth="79" text="Unit No." />
-          <TableColumn fx:id="statusTC" prefWidth="79" text="Status" />
+          <TableColumn fx:id="unitNumberTC" prefWidth="79" />
+          <TableColumn fx:id="statusTC" prefWidth="79" />
         </columns>
       </TableView>
    </children>

@@ -31,11 +31,11 @@
       <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
       <TableView fx:id="ownerTable" layoutX="187.0" layoutY="303.0" prefHeight="243.0" prefWidth="560">
         <columns>
-          <TableColumn fx:id="ownerIdTC" prefWidth="111" text="Owner ID" />
+          <TableColumn fx:id="ownerIdTC" prefWidth="111" text="Phone" />
           <TableColumn fx:id="nameTC" prefWidth="111" text="Name" />
           <TableColumn fx:id="unitNumberTC" prefWidth="111" text="Unit No." />
-          <TableColumn fx:id="phoneTC" prefWidth="111" text="Phone" />
-          <TableColumn fx:id="emailTC" prefWidth="111" text="Email" />
+          <TableColumn fx:id="phoneTC" prefWidth="111" text="Current Email" />
+          <TableColumn fx:id="emailTC" prefWidth="111" text="New Email" />
         </columns>
       </TableView>
    </children>

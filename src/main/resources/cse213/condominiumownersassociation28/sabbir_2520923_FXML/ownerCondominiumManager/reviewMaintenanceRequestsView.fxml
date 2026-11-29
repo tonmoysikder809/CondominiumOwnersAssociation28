@@ -35,11 +35,11 @@
       <TableView fx:id="requestTable" layoutX="94.0" layoutY="410.0" onMouseClicked="#requestTableOnMouseClicked" prefHeight="114.0" prefWidth="560">
         <columns>
           <TableColumn fx:id="requestIdTC" prefWidth="92" text="Request ID" />
-          <TableColumn fx:id="unitNumberTC" prefWidth="92" text="Unit No." />
+          <TableColumn fx:id="unitNumberTC" prefWidth="92" text="Request Date" />
           <TableColumn fx:id="areaTypeTC" prefWidth="92" text="Area" />
-          <TableColumn fx:id="categoryTC" prefWidth="92" text="Category" />
-          <TableColumn fx:id="urgencyTC" prefWidth="92" text="Urgency" />
-          <TableColumn fx:id="sourceTC" prefWidth="92" text="Source" />
+          <TableColumn fx:id="categoryTC" prefWidth="92" text="Decision" />
+          <TableColumn fx:id="urgencyTC" prefWidth="92" text="Description" />
+          <TableColumn fx:id="sourceTC" prefWidth="92" text="Reason" />
         </columns>
       </TableView>
    </children>

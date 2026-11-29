@@ -24,8 +24,8 @@
       <ComboBox fx:id="urgencyCB" layoutX="228.0" layoutY="150.0" prefWidth="220" promptText="Select" />
       <Label layoutX="94.0" layoutY="220.0" text="Description:" />
       <TextArea fx:id="descriptionTA" layoutX="228.0" layoutY="191.0" prefHeight="100" prefWidth="220" wrapText="true" />
-      <Button layoutX="460.0" layoutY="171.0" mnemonicParsing="false" onAction="#submitButtonOnAction" prefWidth="80" text="Submit" />
-      <Button layoutX="476.0" layoutY="241.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefWidth="80" text="Clear" />
+      <Button layoutX="493.0" layoutY="171.0" mnemonicParsing="false" onAction="#submitButtonOnAction" prefWidth="80" text="Submit" />
+      <Button layoutX="500.0" layoutY="229.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefWidth="80" text="Clear" />
       <Button layoutX="636.0" layoutY="228.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
       <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
       <TableView fx:id="requestTable" layoutX="257.0" layoutY="309.0" prefHeight="223.0" prefWidth="369.0">

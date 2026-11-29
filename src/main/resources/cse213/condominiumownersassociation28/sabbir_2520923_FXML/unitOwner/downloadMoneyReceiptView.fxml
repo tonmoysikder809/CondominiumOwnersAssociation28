@@ -34,7 +34,7 @@
           <TableColumn fx:id="paymentIdTC" prefWidth="111" text="Payment ID" />
           <TableColumn fx:id="billIdTC" prefWidth="111" text="Bill ID" />
           <TableColumn fx:id="amountTC" prefWidth="111" text="Amount" />
-          <TableColumn fx:id="paymentDateTC" prefWidth="111" text="Payment Date" />
+          <TableColumn fx:id="paymentDateTC" prefWidth="111" text="Transaction Id" />
           <TableColumn fx:id="statusTC" prefWidth="111" text="Status" />
         </columns>
       </TableView>
