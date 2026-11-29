@@ -46,6 +46,10 @@ public class SubmitMaintenanceRequestController {
     private TableColumn<MaintenanceRequest, String> statusTC;
 
     private final String REQUEST_FILE = "BinFiles/MaintenanceRequest.bin";
+    @FXML
+    private TableColumn statusTC11;
+    @FXML
+    private TableColumn statusTC1;
 
 
     @FXML
