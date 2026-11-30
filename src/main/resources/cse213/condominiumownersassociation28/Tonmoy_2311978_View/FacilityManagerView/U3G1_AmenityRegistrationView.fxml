@@ -31,14 +31,14 @@
          </font>
       </Label>
       <TextField fx:id="capacityTextField" layoutX="390.0" layoutY="127.0" prefHeight="33.0" prefWidth="243.0" />
-      <ComboBox fx:id="openingTimeComboBox" layoutX="35.0" layoutY="219.0" prefHeight="33.0" prefWidth="243.0" />
-      <Label layoutX="35.0" layoutY="186.0" text="Opening Time">
+      <ComboBox fx:id="openingTimeComboBox" layoutX="390.0" layoutY="223.0" prefHeight="33.0" prefWidth="243.0" />
+      <Label layoutX="390.0" layoutY="190.0" text="Opening Time">
          <font>
             <Font name="Archivo Narrow Medium" size="24.0" />
          </font>
       </Label>
-      <ComboBox fx:id="closingTimeComboBox" layoutX="390.0" layoutY="219.0" prefHeight="33.0" prefWidth="243.0" />
-      <Label layoutX="390.0" layoutY="186.0" text="Closing Time">
+      <ComboBox fx:id="closingTimeComboBox" layoutX="390.0" layoutY="308.0" prefHeight="33.0" prefWidth="243.0" />
+      <Label layoutX="390.0" layoutY="275.0" text="Closing Time">
          <font>
             <Font name="Archivo Narrow Medium" size="24.0" />
          </font>
@@ -77,5 +77,11 @@
             <Font name="Roboto Medium" size="18.0" />
          </font>
       </Button>
+      <Label layoutX="35.0" layoutY="190.0" text="Amenity ID">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="amenityIdTextField" layoutX="35.0" layoutY="223.0" prefHeight="33.0" prefWidth="243.0" />
    </children>
 </AnchorPane>

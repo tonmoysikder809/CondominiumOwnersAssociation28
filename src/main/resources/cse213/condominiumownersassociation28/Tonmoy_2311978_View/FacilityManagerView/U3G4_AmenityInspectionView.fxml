@@ -3,7 +3,6 @@
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.control.RadioButton?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextArea?>
@@ -11,7 +10,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Line?>
 <?import javafx.scene.text.Font?>
-
 
 <AnchorPane prefHeight="748.0" prefWidth="743.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Tonmoy_2311978.FacilityManager.Controller.U3G4_AmenityInspectionViewController">
    <children>
@@ -28,7 +26,7 @@
       </Label>
       <TableView fx:id="bookingsAwaitingInspectionTableView" layoutX="34.0" layoutY="118.0" prefHeight="200.0" prefWidth="675.0">
         <columns>
-          <TableColumn fx:id="boolingIdTableCol" prefWidth="75.0" text="Booking ID" />
+          <TableColumn fx:id="bookingIdTableCol" prefWidth="75.0" text="Booking ID" />
           <TableColumn fx:id="amenityTableCol" prefWidth="129.0" text="Amenity" />
             <TableColumn fx:id="unitTableCol" prefWidth="76.0" text="Unit" />
             <TableColumn fx:id="ownerTableCol" prefWidth="168.0" text="Owner" />
@@ -47,16 +45,6 @@
             <Font name="Archivo Narrow Medium" size="24.0" />
          </font>
       </Label>
-      <RadioButton fx:id="goodConditionRadioButton" layoutX="35.0" layoutY="439.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="73.0" text="Good">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </RadioButton>
-      <RadioButton fx:id="damagedConditionRadioButton" layoutX="142.0" layoutY="443.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="88.0" text="Damaged">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </RadioButton>
       <Label layoutX="32.0" layoutY="480.0" text="Inspection Notes">
          <font>
             <Font name="Archivo Narrow Medium" size="24.0" />
@@ -79,5 +67,6 @@
             <Font name="Roboto Medium" size="18.0" />
          </font>
       </Button>
+      <ComboBox fx:id="amenityConditionComboBox" layoutX="35.0" layoutY="439.0" prefHeight="33.0" prefWidth="675.0" />
    </children>
 </AnchorPane>

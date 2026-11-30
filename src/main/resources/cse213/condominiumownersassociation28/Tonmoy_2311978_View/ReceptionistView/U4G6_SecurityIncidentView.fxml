@@ -35,7 +35,7 @@
             <Font name="Archivo Narrow Medium" size="24.0" />
          </font>
       </Label>
-      <TextField fx:id="locationTextField" layoutX="15.0" layoutY="183.0" prefHeight="33.0" prefWidth="716.0" />
+      <TextField fx:id="locationTextField" layoutX="15.0" layoutY="183.0" prefHeight="33.0" prefWidth="345.0" />
       <Label layoutX="15.0" layoutY="235.0" text="Incident Type">
          <font>
             <Font name="Archivo Narrow Medium" size="24.0" />
@@ -64,5 +64,11 @@
             <Font name="Roboto Medium" size="18.0" />
          </font>
       </Button>
+      <Label layoutX="387.0" layoutY="150.0" text="Incident ID">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="incidentIdTextField" layoutX="387.0" layoutY="183.0" prefHeight="33.0" prefWidth="345.0" />
    </children>
 </AnchorPane>

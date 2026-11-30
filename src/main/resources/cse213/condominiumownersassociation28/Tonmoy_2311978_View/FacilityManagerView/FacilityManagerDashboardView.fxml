@@ -17,7 +17,6 @@
             <Font name="Archivo Narrow Medium" size="21.0" />
          </font>
       </Label>
-      <Button layoutX="-530.0" layoutY="-203.0" mnemonicParsing="false" text="Button" />
       <Button layoutX="54.0" layoutY="150.0" mnemonicParsing="false" onAction="#amenityRegistrationButtonOnAction" prefHeight="185.0" prefWidth="284.0" text="Amenity Registration">
          <font>
             <Font name="Archivo Narrow Medium" size="30.0" />

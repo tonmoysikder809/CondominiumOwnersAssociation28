@@ -1,5 +1,6 @@
 package cse213.condominiumownersassociation28.Tonmoy_2311978.Receptionist.Controller;
 
+import cse213.condominiumownersassociation28.Utility.SceneSwitcher;
 import javafx.event.ActionEvent;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TableColumn;
@@ -8,21 +9,20 @@ import javafx.scene.control.TextField;
 
 public class U4G3_VendorWorkerCheckInViewController
 {
-
     @javafx.fxml.FXML
-    private TableColumn entryTypeTableCol;
+    private ComboBox workOrderComboBox;
     @javafx.fxml.FXML
-    private TableColumn nameTableCol;
+    private TableView authorizedWorkersTableView;
     @javafx.fxml.FXML
-    private TableColumn checkInTimeTableCol;
+    private TableColumn workerNameTableCol;
     @javafx.fxml.FXML
-    private ComboBox entryIdComboBox;
+    private TableColumn idNumberTableCol;
     @javafx.fxml.FXML
-    private TableColumn unitWorkOrderTableCol;
+    private TableColumn entryStatusTableCol;
     @javafx.fxml.FXML
-    private TableView activeEntriesTableView;
+    private TextField idNumberTextField;
     @javafx.fxml.FXML
-    private TableColumn entryIdTableCol;
+    private TextField entryIdTextField;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -30,10 +30,12 @@ public class U4G3_VendorWorkerCheckInViewController
 
     @javafx.fxml.FXML
     public void homeButtonOnAction(ActionEvent actionEvent) {
+        SceneSwitcher.switchScene(actionEvent,
+                "/cse213/condominiumownersassociation28/Tonmoy_2311978_View/ReceptionistView/ReceptionistDashboardView.fxml",
+                "Receptionist Dashboard");
     }
 
     @javafx.fxml.FXML
     public void checkInWorkerButtonOnAction(ActionEvent actionEvent) {
     }
-
 }
