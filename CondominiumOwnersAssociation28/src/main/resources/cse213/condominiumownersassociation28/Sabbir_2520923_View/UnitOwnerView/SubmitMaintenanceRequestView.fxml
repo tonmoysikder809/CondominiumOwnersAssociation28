@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Sabbir_2520923.UnitOwner.Controller.SubmitMaintenanceRequestController">
+   <children>
+      <Label layoutX="297.0" layoutY="14.0" style="-fx-font-weight: bold;" text="Submit Maintenance Request">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="120.0" layoutY="70.0" text="Area Type:" />
+      <ComboBox fx:id="areaTypeCB" layoutX="228.0" layoutY="70.0" prefWidth="220" promptText="Select" />
+      <Label layoutX="123.0" layoutY="106.0" text="Category:" />
+      <ComboBox fx:id="categoryCB" layoutX="228.0" layoutY="102.0" prefWidth="220" promptText="Select" />
+      <Label layoutX="125.0" layoutY="154.0" text="Urgency:" />
+      <ComboBox fx:id="urgencyCB" layoutX="228.0" layoutY="150.0" prefWidth="220" promptText="Select" />
+      <Label layoutX="94.0" layoutY="220.0" text="Description:" />
+      <TextArea fx:id="descriptionTA" layoutX="228.0" layoutY="191.0" prefHeight="100" prefWidth="220" wrapText="true" />
+      <Button layoutX="493.0" layoutY="171.0" mnemonicParsing="false" onAction="#submitButtonOnAction" prefWidth="80" text="Submit" />
+      <Button layoutX="500.0" layoutY="229.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefWidth="80" text="Clear" />
+      <Button layoutX="636.0" layoutY="228.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="requestTable" layoutX="257.0" layoutY="309.0" prefHeight="223.0" prefWidth="369.0">
+        <columns>
+          <TableColumn fx:id="requestIdTC" prefWidth="92" text="Discription" />
+          <TableColumn fx:id="areaTypeTC" prefWidth="92" text="Area" />
+          <TableColumn fx:id="categoryTC" prefWidth="92" text="Category" />
+          <TableColumn fx:id="urgencyTC" prefWidth="92" text="Urgency" />
+          <TableColumn fx:id="requestDateTC" prefWidth="92" />
+          <TableColumn fx:id="statusTC" prefWidth="92" />
+            <TableColumn fx:id="statusTC1" prefWidth="92" />
+            <TableColumn fx:id="statusTC11" prefWidth="92" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

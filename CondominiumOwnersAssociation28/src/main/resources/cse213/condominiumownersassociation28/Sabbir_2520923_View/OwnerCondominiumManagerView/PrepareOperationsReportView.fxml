@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Sabbir_2520923.OwnerCondominiumManager.Controller.PrepareOperationsReportController">
+   <children>
+      <Label layoutX="226.0" layoutY="14.0" style="-fx-font-weight: bold;" text="Prepare Monthly Operations Report">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="20" layoutY="74" text="Month:" />
+      <ComboBox fx:id="monthCB" layoutX="175" layoutY="70" prefWidth="220" promptText="Select" />
+      <Label layoutX="20" layoutY="114" text="Year:" />
+      <ComboBox fx:id="yearCB" layoutX="175" layoutY="110" prefWidth="220" promptText="Select" />
+      <Button layoutX="175" layoutY="150" mnemonicParsing="false" onAction="#generateButtonOnAction" prefWidth="220" text="Generate" />
+      <Label layoutX="439.0" layoutY="83.0" text="Maintenance Requests:" />
+      <Label fx:id="totalRequestsLabel" layoutX="186.0" layoutY="199.0" prefWidth="220" text="-" />
+      <Label layoutX="439.0" layoutY="102.0" text="Completed Transfers:" />
+      <Label fx:id="completedTransfersLabel" layoutX="552.0" layoutY="127.0" prefWidth="220" text="-" />
+      <Label layoutX="439.0" layoutY="123.0" text="Security Incidents:" />
+      <Label fx:id="totalIncidentsLabel" layoutX="585.0" layoutY="87.0" prefWidth="220" text="-" />
+      <Label layoutX="444.0" layoutY="154.0" text="Reported Incidents:" />
+      <Label fx:id="reportedIncidentsLabel" layoutX="562.0" layoutY="106.0" prefWidth="220" text="-" />
+      <Button fx:id="saveAsTextFileButton" layoutX="100.0" layoutY="236.0" mnemonicParsing="false" onAction="#saveAsTextFileButtonOnAction" prefWidth="177" text="Save as Text File" />
+      <Button layoutX="421.0" layoutY="236.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="reportTable" layoutX="57.0" layoutY="278.0" prefHeight="247.0" prefWidth="556.0">
+        <columns>
+          <TableColumn fx:id="categoryTC" prefWidth="185" text="Category" />
+          <TableColumn fx:id="itemTC" prefWidth="185" text="Item" />
+          <TableColumn fx:id="countTC" prefWidth="185" text="Count" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

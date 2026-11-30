@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="560" prefWidth="1000" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Sabbir_2520923.UnitOwner.Controller.RequestAmenityBookingController">
+   <children>
+      <Label layoutX="321.0" layoutY="14.0" style="-fx-font-weight: bold;" text="Request Amenity Booking">
+         <font>
+            <Font size="20" />
+         </font>
+      </Label>
+      <Label layoutX="20" layoutY="70" />
+      <Label layoutX="20" layoutY="104" text="Booking Date:" />
+      <DatePicker fx:id="bookingDateDP" layoutX="175" layoutY="100" prefWidth="220" />
+      <Label layoutX="20" layoutY="144" text="Time Slot:" />
+      <ComboBox fx:id="timeSlotCB" layoutX="175" layoutY="140" prefWidth="220" promptText="Select" />
+      <Label layoutX="20" layoutY="184" text="Guests:" />
+      <TextField fx:id="guestsTF" layoutX="175" layoutY="180" prefWidth="220" />
+      <Button layoutX="363.0" layoutY="230.0" mnemonicParsing="false" onAction="#submitButtonOnAction" prefWidth="80" text="Submit" />
+      <Button layoutX="590.0" layoutY="230.0" mnemonicParsing="false" onAction="#backToDashboardButtonOnAction" prefWidth="177" text="Back to Dashboard" />
+      <Label fx:id="messageLabel" layoutX="20" layoutY="515" prefWidth="960" text="" textFill="#b71c1c" />
+      <TableView fx:id="amenityTable" layoutX="169.0" layoutY="290.0" onMouseClicked="#amenityTableOnMouseClicked" prefHeight="244.0" prefWidth="420.0">
+        <columns>
+          <TableColumn fx:id="nameTC" prefWidth="139" text="Booking Date" />
+          <TableColumn fx:id="capacityTC" prefWidth="136.5" text="Time Slot" />
+          <TableColumn fx:id="openingHoursTC" prefWidth="141.5" text="Guest" />
+          <TableColumn fx:id="availableSlotsTC" prefWidth="139" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

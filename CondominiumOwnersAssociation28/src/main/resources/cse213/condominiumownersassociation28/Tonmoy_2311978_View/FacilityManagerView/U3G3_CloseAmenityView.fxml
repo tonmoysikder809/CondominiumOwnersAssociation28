@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="444.0" prefWidth="811.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.condominiumownersassociation28.Tonmoy_2311978.FacilityManager.Controller.U3G3_CloseAmenityViewController">
+   <children>
+      <Label layoutX="24.0" layoutY="27.0" text="Close Amenity">
+         <font>
+            <Font name="Archivo Narrow Medium" size="30.0" />
+         </font>
+      </Label>
+      <Line endX="655.0" layoutX="125.0" layoutY="67.0" startX="-100.0" />
+      <Label layoutX="24.0" layoutY="78.0" text="Select Amenity">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="amenityComboBox" layoutX="24.0" layoutY="111.0" prefHeight="33.0" prefWidth="756.0" />
+      <Label layoutX="24.0" layoutY="154.0" text="Start Date">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="startDateDatePicker" layoutX="27.0" layoutY="187.0" prefHeight="33.0" prefWidth="359.0" />
+      <Label layoutX="406.0" layoutY="154.0" text="End Date">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="endDateDatePicker" layoutX="409.0" layoutY="187.0" prefHeight="33.0" prefWidth="376.0" />
+      <Label layoutX="27.0" layoutY="235.0" text="Closure Reason">
+         <font>
+            <Font name="Archivo Narrow Medium" size="24.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="closureReasonTextArea" layoutX="27.0" layoutY="268.0" prefHeight="100.0" prefWidth="756.0" />
+      <Button layoutX="24.0" layoutY="382.0" mnemonicParsing="false" onAction="#closeButtonOnAction" prefHeight="33.0" prefWidth="763.0" text="Close">
+         <font>
+            <Font name="Roboto Medium" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="652.0" layoutY="27.0" mnemonicParsing="false" onAction="#homeButtonOnAction" prefHeight="33.0" prefWidth="128.0" text="Home">
+         <font>
+            <Font name="Roboto Medium" size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
